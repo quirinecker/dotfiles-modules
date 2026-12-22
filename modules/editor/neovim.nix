@@ -66,6 +66,9 @@ in
       programs.neovim.enable = true;
       programs.zathura.enable = true;
       home.packages = runtimeDependencies pkgs;
+      home.sessionVariables = {
+        VTSLS_VUE_TYEPESCRIPT_PLUGIN = "${pkgs.vue-language-server}/lib/packages/typescript-plugin";
+      };
       xdg.configFile = {
         "nvim/init.lua".source = config.lib.file.mkOutOfStoreSymlink ./neovim/init.lua;
         "nvim/lua".source = config.lib.file.mkOutOfStoreSymlink ./neovim/lua;

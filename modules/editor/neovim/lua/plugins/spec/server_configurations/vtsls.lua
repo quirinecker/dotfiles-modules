@@ -1,7 +1,6 @@
 return {
 	config = function()
-		local vuePluginPath = vim.fn.expand(
-			"~/.config/dotfiles/homes/quirinecker/.npm_global/node_modules/@vue/typescript-plugin/")
+		local vuePluginPath = vim.env.VTSLS_VUE_TYEPESCRIPT_PLUGIN
 		local vue_plugin = {
 			name = '@vue/typescript-plugin',
 			location = vuePluginPath,
