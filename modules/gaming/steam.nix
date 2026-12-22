@@ -1,6 +1,7 @@
 { ... }: {
   flake.modules.nixos.steam = { ... }: {
     programs.steam.enable = true;
+    programs.steam.extest.enable = true;
   };
 
   # requires dotfiles-modules.modules.nixos.hyprland to function
